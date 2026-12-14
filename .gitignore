@@ -1,0 +1,8 @@
+# language: GitIgnore, file: .gitignore, runtime: Node.js, target: Vercel + GitHub
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.log
