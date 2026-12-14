@@ -1,4 +1,3 @@
-// language: JSON, file: package.json, runtime: Node.js, target: Vercel + GitHub
 {
   "name": "reco-rental-shop",
   "version": "1.0.0",
